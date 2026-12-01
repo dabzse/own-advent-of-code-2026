@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+
+# ==============================================================================
+# delbin.sh - Lefordított binárisok, build és debug könyvtárak törlése
+# ==============================================================================
+
+set -euo pipefail
+
+# Lépjünk a szkript könyvtárába (projekt gyökér)
+ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+cd "$ROOT_DIR"
+
+echo -e "\033[1;36m[delbin.sh]\033[0m Lefordított binárisok és build könyvtárak tisztítása..."
+
+# 1. Python cache fájlok (__pycache__, *.pyc)
+find . -type d -name "__pycache__" -exec rm -rf {} + 2>/dev/null || true
+find . -type f -name "*.pyc" -delete 2>/dev/null || true
+
+echo -e "\033[1;32m[delbin.sh]\033[0m A tisztítás sikeresen befejeződött! Minden bináris és build fájl eltávolítva."

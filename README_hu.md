@@ -1,0 +1,81 @@
+# ♠ ♥ Blackjack (21) gyűjtemény ♦ ♣
+
+Blackjack (21) játék implementáció egységes kaszinó szabályrendszerrel, zsetonkezeléssel, konzolos (CLI) és grafikus (GUI) felülettel.
+
+## Támogatott nyelvek és mappák
+
+| Nyelv      | Fő fájl(ok) – CLI \| GUI          | Futtatás – CLI           | Futtatás – GUI          |
+| :--------- | :-------------------------------- | :----------------------- | :---------------------- |
+| **Python** | `python/main.py`, `python/gui.py` | `python3 python/main.py` | `python3 python/gui.py` |
+
+---
+
+## Játékszabályok és funkciók
+
+A megvalósítás szigorú kaszinó Blackjack szabályrendszert követ:
+
+1. **Választható pakliméret (Deck selection)**:
+   - **1 pakli (52 lap)**: alapértelmezett választás a klasszikus egypaklis játékhoz.
+   - **4 pakli (208 lapos cipő)**: a kaszinókban megszokott cipőméret, automatikus újrakeveréssel ha a lapok száma a küszöb alá esik.
+2. **3 személyes kaszinó asztal botokkal (Multiplayer Table)**:
+   - **1. szék (balra)**: `X (Gép)` – gépi játékos alapstratégiával.
+   - **2. szék (középen)**: `Játékos (Te)` – az emberi játékos kiemelt arany fókusszal.
+   - **3. szék (jobbra)**: `Z (Gép)` – gépi játékos alapstratégiával.
+   - **Fent**: `Osztó (Dealer)` – mindhárom szék ellen függetlenül versenyez.
+3. **Kártyaértékek**:
+   - 2–10: számszerű névérték.
+   - J, Q, K (Bubi, Dáma, Király): 10 pont.
+   - A (Ász): 11 vagy 1 pont (dinamikus Soft/Hard kézszámítás a besokallás elkerülésére).
+4. **Kezdeti osztás**:
+   - Mind a három játékos (X, Te, Z) és az osztó 2-2 lapot kap.
+   - Az osztó második lapja rejtett marad a játékosok döntései alatt.
+5. **Kör menete**:
+   - Elsőként `X (Gép)` játssza le a körét.
+   - Másodikként `Játékos (Te)` dönt: Lapkérés, megállás vagy duplázás.
+   - Harmadikként `Z (Gép)` játssza le a körét.
+   - Ha legalább egy játékos nem sokallt be: az osztó felfedi lapját és húz 17 pontig.
+   - Független Showdown eredményhirdetés mindhárom székre.
+6. **Natural Blackjack (21 két lapból)**:
+   - 3:2 arányú azonnali kifizetés (1,5× nyeremény a tétre).
+   - Ha mindkét félnek Blackjackje van: Döntetlen (Push), a teljes tét visszajár.
+7. **Játékos döntési lehetőségek**:
+   - **(H) Hit [Lapkérés]**: új lap húzása. Ha a pontszám 21 fölé megy, besokallás (Bust).
+   - **(S) Stand [Megállás]**: kéz lezárása, a következő játékos / osztó következik.
+   - **(D) Double Down [Duplázás]**: az első körben, ha van elegendő zseton: a tét megduplázódik, pontosan egy további lapot kap a játékos, majd automatikusan megáll.
+8. **Osztó mesterséges intelligenciája**:
+   - Az osztó kötelezően lapot húz 16 pontig, és 17 vagy afelett köteles megállni (Soft/Hard 17 szabály).
+9. **Egyenleg és zsetonkezelés**:
+   - Kezdő egyenleg: $1,000.
+   - Minimális tét: $10.
+   - Ha az egyenleg elfogy, a játékosnak lehetősége van újratölteni ($1,000) vagy kilépni.
+10. **Vizuális felület**:
+    - **CLI**: Egységes vízszintes 3 személyes asztal kártyadoboz-grafikával, ANSI színkódokkal (♠ ♥ ♦ ♣).
+    - **GUI**: Modern grafikus felület (Tkinter) zöld kaszinó posztó asztallal és 3 személyes elrendezéssel.
+
+---
+
+## Gyorsindítás
+
+### 1. Python
+
+```bash
+# Konzolos (CLI):
+python3 python/main.py
+
+# Grafikus (Tkinter GUI):
+python3 python/gui.py
+```
+
+---
+
+## Takarítás és binárisok törlése (`delbin.sh`)
+
+A projekt tartalmaz egy kényelmi karbantartó szkriptet ([`delbin.sh`](delbin.sh)), amellyel egyetlen paranccsal eltávolítható az összes fordítási melléktermék:
+
+- **Python**: `__pycache__/`, `*.pyc`
+
+Futtatás:
+
+```bash
+./delbin.sh
+```
