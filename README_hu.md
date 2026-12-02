@@ -1,18 +1,19 @@
 # ♠ ♥ Blackjack (21) gyűjtemény ♦ ♣
 
-Blackjack (21) játék implementáció egységes kaszinó szabályrendszerrel, zsetonkezeléssel, konzolos (CLI) és grafikus (GUI) felülettel.
+Blackjack (21) játék implementációk **2 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
 
 ## Támogatott nyelvek és mappák
 
-| Nyelv      | Fő fájl(ok) – CLI \| GUI          | Futtatás – CLI           | Futtatás – GUI          |
-| :--------- | :-------------------------------- | :----------------------- | :---------------------- |
-| **Python** | `python/main.py`, `python/gui.py` | `python3 python/main.py` | `python3 python/gui.py` |
+| Nyelv          | Fő fájl(ok) – CLI \| GUI                           | Futtatás – CLI                 | Futtatás – GUI / Web GUI                |
+| :------------- | :------------------------------------------------- | :----------------------------- | :-------------------------------------- |
+| **Python**     | `python/main.py`, `python/gui.py`                  | `python3 python/main.py`       | `python3 python/gui.py`                 |
+| **JavaScript** | `javascript/blackjack.js`, `javascript/index.html` | `node javascript/blackjack.js` | `javascript/index.html` *(böngészőben)* |
 
 ---
 
 ## Játékszabályok és funkciók
 
-A megvalósítás szigorú kaszinó Blackjack szabályrendszert követ:
+Mind a **2 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
 
 1. **Választható pakliméret (Deck selection)**:
    - **1 pakli (52 lap)**: alapértelmezett választás a klasszikus egypaklis játékhoz.
@@ -50,11 +51,11 @@ A megvalósítás szigorú kaszinó Blackjack szabályrendszert követ:
    - Ha az egyenleg elfogy, a játékosnak lehetősége van újratölteni ($1,000) vagy kilépni.
 10. **Vizuális felület**:
     - **CLI**: Egységes vízszintes 3 személyes asztal kártyadoboz-grafikával, ANSI színkódokkal (♠ ♥ ♦ ♣).
-    - **GUI**: Modern grafikus felület (Tkinter) zöld kaszinó posztó asztallal és 3 személyes elrendezéssel.
+    - **GUI**: Modern grafikus felületek (Tkinter, Web GUI) zöld kaszinó posztó asztallal és 3 személyes elrendezéssel.
 
 ---
 
-## Gyorsindítás
+## Gyorsindítás nyelvenként
 
 ### 1. Python
 
@@ -64,6 +65,16 @@ python3 python/main.py
 
 # Grafikus (Tkinter GUI):
 python3 python/gui.py
+```
+
+### 2. JavaScript (Node.js és web)
+
+```bash
+# Terminálban:
+node javascript/blackjack.js
+
+# Böngészőben:
+# Nyisd meg a javascript/index.html fájlt bármely böngészőben!
 ```
 
 ---

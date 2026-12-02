@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>♠ ♥ Blackjack Casino (21) ♦ ♣</title>
+    <meta name="author" content="@dabzse, @mny, @mnyilas">
+    <link rel="stylesheet" href="blackjack.css">
+</head>
+
+<body>
+    <header>
+        <h1>♠ Blackjack Casino ♦</h1>
+        <p id="headerSubtitle">Osztó 17-nél megáll • Blackjack 3:2-t fizet • 1 pakli (52 lap)</p>
+    </header>
+
+    <div class="table">
+        <!-- Osztó sáv -->
+        <div class="hand-container dealer-container">
+            <div class="hand-header">
+                <span class="hand-title">Osztó (Dealer)</span>
+                <span class="score-badge" id="dealerScore">?</span>
+            </div>
+            <div class="cards-row" id="dealerCards"></div>
+        </div>
+
+        <!-- 3 Játékos ülés (X, Te, Z) -->
+        <div class="players-row">
+            <!-- Bal szék: X (Gép) -->
+            <div class="hand-container bot-container" id="seatX">
+                <div class="hand-header">
+                    <span class="hand-title">X <small>(Gép)</small></span>
+                    <span class="score-badge" id="scoreX">0</span>
+                </div>
+                <div class="cards-row" id="cardsX"></div>
+                <div class="seat-status" id="statusX">Várakozás...</div>
+            </div>
+
+            <!-- Középső szék: Játékos (Te) -->
+            <div class="hand-container player-container" id="seatPlayer">
+                <div class="hand-header">
+                    <span class="hand-title">Játékos <span class="tag-you">(Te)</span></span>
+                    <span class="score-badge" id="playerScore">0</span>
+                </div>
+                <div class="cards-row" id="playerCards"></div>
+                <div class="seat-status" id="statusPlayer">Várakozás...</div>
+            </div>
+
+            <!-- Jobb szék: Z (Gép) -->
+            <div class="hand-container bot-container" id="seatZ">
+                <div class="hand-header">
+                    <span class="hand-title">Z <small>(Gép)</small></span>
+                    <span class="score-badge" id="scoreZ">0</span>
+                </div>
+                <div class="cards-row" id="cardsZ"></div>
+                <div class="seat-status" id="statusZ">Várakozás...</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="controls">
+        <div class="status-bar">
+            <div>
+                Zsetonod:
+                <span class="status-chips" id="chipDisplay">$1000</span>
+            </div>
+            <div class="deck-selector" id="deckSelector">
+                <span>Pakli:</span>
+                <button type="button" class="btn-deck active" id="btnDeck1" onclick="setDecks(1)">1 pakli (52 lap)</button>
+                <button type="button" class="btn-deck" id="btnDeck4" onclick="setDecks(4)">4 pakli (208 lap)</button>
+            </div>
+            <div>
+                Téted:
+                <span class="status-bet" id="betDisplay">$50</span>
+            </div>
+        </div>
+
+        <div class="message-banner" id="messageBanner">
+            Válassz paklit, tegyél tétet és kattints az Osztás gombra!
+        </div>
+
+        <div class="bet-selector" id="betControls">
+            <button type="button" onclick="adjustBet(-25)">-25</button>
+            <button type="button" onclick="adjustBet(25)">+25</button>
+            <button type="button" onclick="adjustBet(100)">+100</button>
+            <button type="button" class="btn-primary" id="btnDeal" onclick="startRound()">
+                OSZTÁS
+            </button>
+        </div>
+
+        <div class="btn-group" id="actionControls" style="display: none">
+            <button type="button" class="btn-action" id="btnHit" onclick="playerHit()">
+                Lapkérés (Hit)
+            </button>
+            <button type="button" class="btn-danger" id="btnStand" onclick="playerStand()">
+                Megállás (Stand)
+            </button>
+            <button type="button" class="btn-special" id="btnDouble" onclick="playerDouble()">
+                Duplázás (Double)
+            </button>
+        </div>
+
+        <div class="btn-group" id="refillControls" style="display: none">
+            <button type="button" class="btn-primary" onclick="refillChips()">
+                Újratöltés ($1000)
+            </button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

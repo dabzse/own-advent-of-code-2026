@@ -1,0 +1,10 @@
+{
+  "name": "blackjack-js",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Blackjack CLI and Browser in JavaScript",
+  "main": "blackjack.js",
+  "scripts": {
+    "start": "node blackjack.js"
+  }
+}
