@@ -1,6 +1,6 @@
 # ♠ ♥ Blackjack (21) gyűjtemény ♦ ♣
 
-Blackjack (21) játék implementációk **2 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
+Blackjack (21) játék implementációk **3 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
 
 ## Támogatott nyelvek és mappák
 
@@ -8,12 +8,13 @@ Blackjack (21) játék implementációk **2 különböző programozási nyelven*
 | :------------- | :------------------------------------------------- | :----------------------------- | :-------------------------------------- |
 | **Python**     | `python/main.py`, `python/gui.py`                  | `python3 python/main.py`       | `python3 python/gui.py`                 |
 | **JavaScript** | `javascript/blackjack.js`, `javascript/index.html` | `node javascript/blackjack.js` | `javascript/index.html` *(böngészőben)* |
+| **Lua**        | `lua/blackjack.lua`, `lua/blackjack_gui.lua`       | `lua lua/blackjack.lua`        | `lua lua/blackjack_gui.lua`             |
 
 ---
 
 ## Játékszabályok és funkciók
 
-Mind a **2 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
+Mind a **3 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
 
 1. **Választható pakliméret (Deck selection)**:
    - **1 pakli (52 lap)**: alapértelmezett választás a klasszikus egypaklis játékhoz.
@@ -51,7 +52,7 @@ Mind a **2 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendsze
    - Ha az egyenleg elfogy, a játékosnak lehetősége van újratölteni ($1,000) vagy kilépni.
 10. **Vizuális felület**:
     - **CLI**: Egységes vízszintes 3 személyes asztal kártyadoboz-grafikával, ANSI színkódokkal (♠ ♥ ♦ ♣).
-    - **GUI**: Modern grafikus felületek (Tkinter, Web GUI) zöld kaszinó posztó asztallal és 3 személyes elrendezéssel.
+    - **GUI**: Modern grafikus felületek (Tkinter, Web GUI, Zenity) zöld kaszinó posztó asztallal és 3 személyes elrendezéssel.
 
 ---
 
@@ -75,6 +76,16 @@ node javascript/blackjack.js
 
 # Böngészőben:
 # Nyisd meg a javascript/index.html fájlt bármely böngészőben!
+```
+
+### 3. Lua
+
+```bash
+# Konzolos (CLI):
+lua lua/blackjack.lua
+
+# Grafikus (Zenity GUI):
+lua lua/blackjack_gui.lua
 ```
 
 ---
