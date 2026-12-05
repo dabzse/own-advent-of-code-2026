@@ -1,6 +1,6 @@
 # ♠ ♥ Blackjack (21) gyűjtemény ♦ ♣
 
-Blackjack (21) játék implementációk **4 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
+Blackjack (21) játék implementációk **5 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
 
 ## Támogatott nyelvek és mappák
 
@@ -10,12 +10,13 @@ Blackjack (21) játék implementációk **4 különböző programozási nyelven*
 | **JavaScript** | `javascript/blackjack.js`, `javascript/index.html` | `node javascript/blackjack.js` | `javascript/index.html` *(böngészőben)* |
 | **Lua**        | `lua/blackjack.lua`, `lua/blackjack_gui.lua`       | `lua lua/blackjack.lua`        | `lua lua/blackjack_gui.lua`             |
 | **Ruby**       | `ruby/blackjack.rb`, `ruby/gui.rb`                 | `ruby ruby/blackjack.rb`       | `ruby ruby/gui.rb`                      |
+| **PHP**        | `php/blackjack.php`, `php/gui.php`                 | `php php/blackjack.php`        | `php php/gui.php`                       |
 
 ---
 
 ## Játékszabályok és funkciók
 
-Mind a **4 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
+Mind a **5 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
 
 1. **Választható pakliméret (Deck selection)**:
    - **1 pakli (52 lap)**: alapértelmezett választás a klasszikus egypaklis játékhoz.
@@ -97,6 +98,16 @@ ruby ruby/blackjack.rb
 
 # Grafikus (Web GUI):
 ruby ruby/gui.rb
+```
+
+### 5. PHP
+
+```bash
+# Konzolos (CLI):
+php php/blackjack.php
+
+# Grafikus (Web GUI):
+php php/gui.php
 ```
 
 ---
