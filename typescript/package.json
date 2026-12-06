@@ -1,0 +1,20 @@
+{
+  "name": "blackjack-ts",
+  "version": "1.0.0",
+  "description": "Blackjack CLI Game in TypeScript",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsc && node dist/main.js",
+    "gui": "tsc && node dist/gui.js"
+  },
+  "keywords": [
+    "blackjack",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.6"
+  }
+}
