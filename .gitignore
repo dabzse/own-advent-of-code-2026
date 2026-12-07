@@ -6,3 +6,7 @@ __pycache__/
 node_modules/
 dist/
 typescript/dist/
+
+# Dart
+dart/blackjack
+dart/gui

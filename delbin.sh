@@ -19,5 +19,7 @@ find . -type f -name "*.pyc" -delete 2>/dev/null || true
 # 2. TypeScript (dist kimeneti könyvtár)
 rm -rf typescript/dist 2>/dev/null || true
 
+# 3. Dart (lefordított binárisok)
+rm -f dart/blackjack dart/gui dart/*.exe 2>/dev/null || true
 
 echo -e "\033[1;32m[delbin.sh]\033[0m A tisztítás sikeresen befejeződött! Minden bináris és build fájl eltávolítva."

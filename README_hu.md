@@ -1,6 +1,6 @@
 # ♠ ♥ Blackjack (21) gyűjtemény ♦ ♣
 
-Blackjack (21) játék implementációk **6 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
+Blackjack (21) játék implementációk **7 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
 
 ## Támogatott nyelvek és mappák
 
@@ -12,12 +12,13 @@ Blackjack (21) játék implementációk **6 különböző programozási nyelven*
 | **Ruby**       | `ruby/blackjack.rb`, `ruby/gui.rb`                 | `ruby ruby/blackjack.rb`                    | `ruby ruby/gui.rb`                         |
 | **PHP**        | `php/blackjack.php`, `php/gui.php`                 | `php php/blackjack.php`                     | `php php/gui.php`                          |
 | **TypeScript** | `typescript/src/main.ts`, `typescript/src/gui.ts`  | `cd typescript && tsc && node dist/main.js` | `cd typescript && tsc && node dist/gui.js` |
+| **Dart**       | `dart/blackjack.dart`, `dart/gui.dart`             | `dart dart/blackjack.dart`                  | `dart dart/gui.dart`                       |
 
 ---
 
 ## Játékszabályok és funkciók
 
-Mind a **6 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
+Mind a **7 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
 
 1. **Választható pakliméret (Deck selection)**:
    - **1 pakli (52 lap)**: alapértelmezett választás a klasszikus egypaklis játékhoz.
@@ -119,6 +120,16 @@ cd typescript && tsc && node dist/main.js
 
 # Grafikus (Web GUI):
 cd typescript && tsc && node dist/gui.js
+```
+
+### 7. Dart
+
+```bash
+# Konzolos (CLI):
+dart dart/blackjack.dart
+
+# Grafikus (Web GUI):
+dart dart/gui.dart
 ```
 
 ---
