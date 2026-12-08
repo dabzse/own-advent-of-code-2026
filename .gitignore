@@ -10,3 +10,12 @@ typescript/dist/
 # Dart
 dart/blackjack
 dart/gui
+
+# Go
+go/blackjack
+go/blackjack-gui
+go/main
+go/gui
+
+# Other
+*.exe

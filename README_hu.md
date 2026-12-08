@@ -1,6 +1,6 @@
 # ♠ ♥ Blackjack (21) gyűjtemény ♦ ♣
 
-Blackjack (21) játék implementációk **7 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
+Blackjack (21) játék implementációk **8 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
 
 ## Támogatott nyelvek és mappák
 
@@ -13,12 +13,13 @@ Blackjack (21) játék implementációk **7 különböző programozási nyelven*
 | **PHP**        | `php/blackjack.php`, `php/gui.php`                 | `php php/blackjack.php`                     | `php php/gui.php`                          |
 | **TypeScript** | `typescript/src/main.ts`, `typescript/src/gui.ts`  | `cd typescript && tsc && node dist/main.js` | `cd typescript && tsc && node dist/gui.js` |
 | **Dart**       | `dart/blackjack.dart`, `dart/gui.dart`             | `dart dart/blackjack.dart`                  | `dart dart/gui.dart`                       |
+| **Go**         | `go/main.go`, `go/gui.go`                          | `cd go && go run .`                         | `cd go && go run gui.go`                   |
 
 ---
 
 ## Játékszabályok és funkciók
 
-Mind a **7 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
+Mind a **8 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
 
 1. **Választható pakliméret (Deck selection)**:
    - **1 pakli (52 lap)**: alapértelmezett választás a klasszikus egypaklis játékhoz.
@@ -132,6 +133,16 @@ dart dart/blackjack.dart
 dart dart/gui.dart
 ```
 
+### 8. Go
+
+```bash
+# Konzolos (CLI):
+cd go && go run .
+
+# Grafikus (Web GUI):
+cd go && go run gui.go
+```
+
 ---
 
 ## Takarítás és binárisok törlése (`delbin.sh`)
@@ -139,7 +150,7 @@ dart dart/gui.dart
 A projekt tartalmaz egy kényelmi karbantartó szkriptet ([`delbin.sh`](delbin.sh)), amellyel egyetlen paranccsal eltávolítható az összes fordítási melléktermék:
 
 - **Python**: `__pycache__/`, `*.pyc`
-
+- **Go**: `go/blackjack`, `go/blackjack-gui`, `go/main`, `go/gui`, `go/*.exe`
 Futtatás:
 
 ```bash
