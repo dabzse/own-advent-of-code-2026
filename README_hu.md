@@ -1,25 +1,26 @@
 # ♠ ♥ Blackjack (21) gyűjtemény ♦ ♣
 
-Blackjack (21) játék implementációk **8 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
+Blackjack (21) játék implementációk **9 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
 
 ## Támogatott nyelvek és mappák
 
-| Nyelv          | Fő fájl(ok) – CLI \| GUI                           | Futtatás – CLI                              | Futtatás – GUI / Web GUI                   |
-| :------------- | :------------------------------------------------- | :------------------------------------------ | :----------------------------------------- |
-| **Python**     | `python/main.py`, `python/gui.py`                  | `python3 python/main.py`                    | `python3 python/gui.py`                    |
-| **JavaScript** | `javascript/blackjack.js`, `javascript/index.html` | `node javascript/blackjack.js`              | `javascript/index.html` *(böngészőben)*    |
-| **Lua**        | `lua/blackjack.lua`, `lua/blackjack_gui.lua`       | `lua lua/blackjack.lua`                     | `lua lua/blackjack_gui.lua`                |
-| **Ruby**       | `ruby/blackjack.rb`, `ruby/gui.rb`                 | `ruby ruby/blackjack.rb`                    | `ruby ruby/gui.rb`                         |
-| **PHP**        | `php/blackjack.php`, `php/gui.php`                 | `php php/blackjack.php`                     | `php php/gui.php`                          |
-| **TypeScript** | `typescript/src/main.ts`, `typescript/src/gui.ts`  | `cd typescript && tsc && node dist/main.js` | `cd typescript && tsc && node dist/gui.js` |
-| **Dart**       | `dart/blackjack.dart`, `dart/gui.dart`             | `dart dart/blackjack.dart`                  | `dart dart/gui.dart`                       |
-| **Go**         | `go/main.go`, `go/gui.go`                          | `cd go && go run .`                         | `cd go && go run gui.go`                   |
+| Nyelv          | Fő fájl(ok) – CLI \| GUI                           | Futtatás – CLI                                             | Futtatás – GUI / Web GUI                                          |
+| :------------- | :------------------------------------------------- | :--------------------------------------------------------- | :---------------------------------------------------------------- |
+| **Python**     | `python/main.py`, `python/gui.py`                  | `python3 python/main.py`                                   | `python3 python/gui.py`                                           |
+| **JavaScript** | `javascript/blackjack.js`, `javascript/index.html` | `node javascript/blackjack.js`                             | `javascript/index.html` *(böngészőben)*                           |
+| **Lua**        | `lua/blackjack.lua`, `lua/blackjack_gui.lua`       | `lua lua/blackjack.lua`                                    | `lua lua/blackjack_gui.lua`                                       |
+| **Ruby**       | `ruby/blackjack.rb`, `ruby/gui.rb`                 | `ruby ruby/blackjack.rb`                                   | `ruby ruby/gui.rb`                                                |
+| **PHP**        | `php/blackjack.php`, `php/gui.php`                 | `php php/blackjack.php`                                    | `php php/gui.php`                                                 |
+| **TypeScript** | `typescript/src/main.ts`, `typescript/src/gui.ts`  | `cd typescript && tsc && node dist/main.js`                | `cd typescript && tsc && node dist/gui.js`                        |
+| **Dart**       | `dart/blackjack.dart`, `dart/gui.dart`             | `dart dart/blackjack.dart`                                 | `dart dart/gui.dart`                                              |
+| **Go**         | `go/main.go`, `go/gui.go`                          | `cd go && go run .`                                        | `cd go && go run gui.go`                                          |
+| **Pascal**     | `pascal/main.pas`, `pascal/gui.pas`, `lazarus/`    | `cd pascal && fpc -O2 main.pas -oblackjack && ./blackjack` | `cd pascal && fpc -O2 gui.pas -oblackjack-gui && ./blackjack-gui` |
 
 ---
 
 ## Játékszabályok és funkciók
 
-Mind a **8 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
+Mind a **9 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
 
 1. **Választható pakliméret (Deck selection)**:
    - **1 pakli (52 lap)**: alapértelmezett választás a klasszikus egypaklis játékhoz.
@@ -57,7 +58,7 @@ Mind a **8 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendsze
    - Ha az egyenleg elfogy, a játékosnak lehetősége van újratölteni ($1,000) vagy kilépni.
 10. **Vizuális felület**:
     - **CLI**: Egységes vízszintes 3 személyes asztal kártyadoboz-grafikával, ANSI színkódokkal (♠ ♥ ♦ ♣).
-    - **GUI**: Modern grafikus felületek (Tkinter, Web GUI, Zenity) zöld kaszinó posztó asztallal és 3 személyes elrendezéssel.
+    - **GUI**: Modern grafikus felületek (Tkinter, Web GUI, Zenity, Lazarus LCL) zöld kaszinó posztó asztallal és 3 személyes elrendezéssel.
 
 ---
 
@@ -143,6 +144,19 @@ cd go && go run .
 cd go && go run gui.go
 ```
 
+### 9. Pascal (Free Pascal / Lazarus)
+
+```bash
+# Konzolos (CLI):
+cd pascal && fpc -O2 main.pas -oblackjack && ./blackjack
+
+# Grafikus (Web GUI):
+cd pascal && fpc -O2 gui.pas -oblackjack-gui && ./blackjack-gui
+
+# Lazarus Desktop GUI:
+# Nyisd meg a pascal/lazarus/BlackjackLazarus.lpi fájlt Lazarusban!
+```
+
 ---
 
 ## Takarítás és binárisok törlése (`delbin.sh`)
@@ -151,6 +165,8 @@ A projekt tartalmaz egy kényelmi karbantartó szkriptet ([`delbin.sh`](delbin.s
 
 - **Python**: `__pycache__/`, `*.pyc`
 - **Go**: `go/blackjack`, `go/blackjack-gui`, `go/main`, `go/gui`, `go/*.exe`
+- **Pascal**: `pascal/blackjack`, `pascal/blackjack-gui`, `pascal/*.o`, `pascal/*.ppu`
+
 Futtatás:
 
 ```bash

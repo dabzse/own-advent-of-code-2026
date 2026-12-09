@@ -25,5 +25,8 @@ rm -f dart/blackjack dart/gui dart/*.exe 2>/dev/null || true
 # 4. Go (lefordított binárisok)
 rm -f go/blackjack go/blackjack-gui go/main go/gui go/*.exe 2>/dev/null || true
 
+# 5. Pascal (Free Pascal / Lazarus binárisok és tárgykódok)
+rm -f pascal/blackjack pascal/blackjack-gui pascal/*.o pascal/*.ppu pascal/lazarus/*.o pascal/lazarus/*.ppu pascal/lazarus/BlackjackLazarus 2>/dev/null || true
+rm -rf pascal/lazarus/lib 2>/dev/null || true
 
 echo -e "\033[1;32m[delbin.sh]\033[0m A tisztítás sikeresen befejeződött! Minden bináris és build fájl eltávolítva."

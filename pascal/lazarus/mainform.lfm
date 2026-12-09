@@ -1,0 +1,443 @@
+object MainForm: TMainForm
+  Left = 280
+  Height = 620
+  Top = 150
+  Width = 920
+  Caption = '♠ ♥ Blackjack Casino (21) - Lazarus GUI ♦ ♣'
+  ClientHeight = 620
+  ClientWidth = 920
+  Color = 1978903
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  Position = poScreenCenter
+  LCLVersion = '3.2.0.0'
+  object PanelTop: TPanel
+    Left = 0
+    Height = 85
+    Top = 0
+    Width = 920
+    Align = alTop
+    BevelOuter = bvNone
+    ClientHeight = 85
+    ClientWidth = 920
+    Color = 1978903
+    ParentColor = False
+    TabOrder = 0
+    object LabelTitle: TLabel
+      Left = 16
+      Height = 28
+      Top = 10
+      Width = 888
+      Align = alTop
+      Alignment = taCenter
+      Caption = '♠ BLACKJACK CASINO ♦'
+      Font.Color = 11259379
+      Font.Height = -22
+      Font.Style = [fsBold]
+      ParentColor = False
+      ParentFont = False
+    end
+    object LabelSubtitle: TLabel
+      Left = 16
+      Height = 17
+      Top = 40
+      Width = 888
+      Align = alTop
+      Alignment = taCenter
+      Caption = 'Asztal: [X (Gép)] — [Játékos (Te)] — [Z (Gép)] • Osztó 17-nél áll • Blackjack fizet 3:2'
+      Font.Color = 11061667
+      ParentColor = False
+      ParentFont = False
+    end
+    object LabelDecks: TLabel
+      Left = 260
+      Height = 20
+      Top = 58
+      Width = 42
+      Caption = 'Pakli:'
+      Font.Color = 11259379
+      Font.Style = [fsBold]
+      ParentColor = False
+      ParentFont = False
+    end
+    object BtnDeck1: TButton
+      Left = 310
+      Height = 24
+      Top = 56
+      Width = 140
+      Caption = '1 pakli (52 lap)'
+      TabOrder = 0
+      OnClick = BtnDeck1Click
+    end
+    object BtnDeck4: TButton
+      Left = 460
+      Height = 24
+      Top = 56
+      Width = 140
+      Caption = '4 pakli (208 lap)'
+      TabOrder = 1
+      OnClick = BtnDeck4Click
+    end
+  end
+  object PanelTable: TPanel
+    Left = 16
+    Height = 420
+    Top = 90
+    Width = 888
+    Align = alClient
+    BorderSpacing.Left = 16
+    BorderSpacing.Right = 16
+    BevelColor = 3649492
+    BevelWidth = 2
+    ClientHeight = 420
+    ClientWidth = 888
+    Color = 1060875
+    ParentColor = False
+    TabOrder = 1
+    object PanelDealer: TPanel
+      Left = 2
+      Height = 120
+      Top = 2
+      Width = 884
+      Align = alTop
+      BevelOuter = bvNone
+      ClientHeight = 120
+      ClientWidth = 884
+      Color = 1060875
+      ParentColor = False
+      TabOrder = 0
+      object LabelDealer: TLabel
+        Left = 10
+        Height = 18
+        Top = 6
+        Width = 864
+        Align = alTop
+        BorderSpacing.Left = 10
+        Caption = 'Osztó keze (? pont):'
+        Font.Color = 11259379
+        Font.Height = -14
+        Font.Style = [fsBold]
+        ParentColor = False
+        ParentFont = False
+      end
+      object MemoDealer: TMemo
+        Left = 10
+        Height = 85
+        Top = 26
+        Width = 864
+        Align = alClient
+        BorderSpacing.Around = 8
+        Color = 1714207
+        Font.Color = clWhite
+        Font.Height = -15
+        ParentFont = False
+        ReadOnly = True
+        TabOrder = 0
+      end
+    end
+    object PanelPlayers: TPanel
+      Left = 2
+      Height = 296
+      Top = 122
+      Width = 884
+      Align = alClient
+      BevelOuter = bvNone
+      ClientHeight = 296
+      ClientWidth = 884
+      Color = 1060875
+      ParentColor = False
+      TabOrder = 1
+      object PanelX: TPanel
+        Left = 6
+        Height = 284
+        Top = 6
+        Width = 280
+        Align = alLeft
+        BorderSpacing.Around = 6
+        BevelColor = 4151614
+        ClientHeight = 284
+        ClientWidth = 280
+        Color = 1450262
+        ParentColor = False
+        TabOrder = 0
+        object LabelX: TLabel
+          Left = 6
+          Height = 18
+          Top = 6
+          Width = 268
+          Align = alTop
+          Caption = 'X (Gép): 0 pont'
+          Font.Color = 11259379
+          Font.Height = -13
+          Font.Style = [fsBold]
+          ParentColor = False
+          ParentFont = False
+        end
+        object MemoX: TMemo
+          Left = 6
+          Height = 210
+          Top = 28
+          Width = 268
+          Align = alClient
+          BorderSpacing.Around = 4
+          Color = 1714207
+          Font.Color = clWhite
+          Font.Height = -14
+          ParentFont = False
+          ReadOnly = True
+          TabOrder = 0
+        end
+        object LabelXStatus: TLabel
+          Left = 6
+          Height = 16
+          Top = 258
+          Width = 268
+          Align = alBottom
+          Alignment = taCenter
+          Font.Color = 16434817
+          Font.Style = [fsBold]
+          ParentColor = False
+          ParentFont = False
+        end
+      end
+      object PanelPlayer: TPanel
+        Left = 298
+        Height = 284
+        Top = 6
+        Width = 288
+        Align = alClient
+        BorderSpacing.Around = 6
+        BevelColor = 3649492
+        BevelWidth = 2
+        ClientHeight = 284
+        ClientWidth = 288
+        Color = 1780249
+        ParentColor = False
+        TabOrder = 1
+        object LabelPlayer: TLabel
+          Left = 6
+          Height = 18
+          Top = 6
+          Width = 276
+          Align = alTop
+          Caption = 'Játékos (Te): 0 pont'
+          Font.Color = 11259379
+          Font.Height = -13
+          Font.Style = [fsBold]
+          ParentColor = False
+          ParentFont = False
+        end
+        object MemoPlayer: TMemo
+          Left = 6
+          Height = 210
+          Top = 28
+          Width = 276
+          Align = alClient
+          BorderSpacing.Around = 4
+          Color = 1714207
+          Font.Color = clWhite
+          Font.Height = -14
+          ParentFont = False
+          ReadOnly = True
+          TabOrder = 0
+        end
+        object LabelPlayerStatus: TLabel
+          Left = 6
+          Height = 16
+          Top = 258
+          Width = 276
+          Align = alBottom
+          Alignment = taCenter
+          Font.Color = 8683140
+          Font.Style = [fsBold]
+          ParentColor = False
+          ParentFont = False
+        end
+      end
+      object PanelZ: TPanel
+        Left = 598
+        Height = 284
+        Top = 6
+        Width = 280
+        Align = alRight
+        BorderSpacing.Around = 6
+        BevelColor = 4151614
+        ClientHeight = 284
+        ClientWidth = 280
+        Color = 1450262
+        ParentColor = False
+        TabOrder = 2
+        object LabelZ: TLabel
+          Left = 6
+          Height = 18
+          Top = 6
+          Width = 268
+          Align = alTop
+          Caption = 'Z (Gép): 0 pont'
+          Font.Color = 11259379
+          Font.Height = -13
+          Font.Style = [fsBold]
+          ParentColor = False
+          ParentFont = False
+        end
+        object MemoZ: TMemo
+          Left = 6
+          Height = 210
+          Top = 28
+          Width = 268
+          Align = alClient
+          BorderSpacing.Around = 4
+          Color = 1714207
+          Font.Color = clWhite
+          Font.Height = -14
+          ParentFont = False
+          ReadOnly = True
+          TabOrder = 0
+        end
+        object LabelZStatus: TLabel
+          Left = 6
+          Height = 16
+          Top = 258
+          Width = 268
+          Align = alBottom
+          Alignment = taCenter
+          Font.Color = 16434817
+          Font.Style = [fsBold]
+          ParentColor = False
+          ParentFont = False
+        end
+      end
+    end
+  end
+  object PanelControls: TPanel
+    Left = 0
+    Height = 110
+    Top = 510
+    Width = 920
+    Align = alBottom
+    BevelOuter = bvNone
+    ClientHeight = 110
+    ClientWidth = 920
+    Color = 1978903
+    ParentColor = False
+    TabOrder = 2
+    object LabelBanner: TLabel
+      Left = 16
+      Height = 20
+      Top = 6
+      Width = 888
+      Align = alTop
+      Alignment = taCenter
+      Caption = 'Kattints az Osztás gombra a játék megkezdéséhez!'
+      Font.Color = clWhite
+      Font.Height = -14
+      Font.Style = [fsBold]
+      ParentColor = False
+      ParentFont = False
+    end
+    object LabelChips: TLabel
+      Left = 32
+      Height = 20
+      Top = 32
+      Width = 120
+      Caption = 'Zseton: $1000'
+      Font.Color = 8505220
+      Font.Height = -14
+      Font.Style = [fsBold]
+      ParentColor = False
+      ParentFont = False
+    end
+    object LabelBet: TLabel
+      Left = 180
+      Height = 20
+      Top = 32
+      Width = 90
+      Caption = 'Tét: $50'
+      Font.Color = 11259379
+      Font.Height = -14
+      Font.Style = [fsBold]
+      ParentColor = False
+      ParentFont = False
+    end
+    object BtnBetMinus25: TButton
+      Left = 32
+      Height = 30
+      Top = 64
+      Width = 60
+      Caption = '-25'
+      TabOrder = 0
+      OnClick = BtnBetMinus25Click
+    end
+    object BtnBetPlus25: TButton
+      Left = 98
+      Height = 30
+      Top = 64
+      Width = 60
+      Caption = '+25'
+      TabOrder = 1
+      OnClick = BtnBetPlus25Click
+    end
+    object BtnBetPlus100: TButton
+      Left = 164
+      Height = 30
+      Top = 64
+      Width = 60
+      Caption = '+100'
+      TabOrder = 2
+      OnClick = BtnBetPlus100Click
+    end
+    object BtnDeal: TButton
+      Left = 240
+      Height = 34
+      Top = 62
+      Width = 110
+      Caption = 'OSZTÁS'
+      Font.Style = [fsBold]
+      ParentFont = False
+      TabOrder = 3
+      OnClick = BtnDealClick
+    end
+    object BtnHit: TButton
+      Left = 370
+      Height = 34
+      Top = 62
+      Width = 130
+      Caption = 'Lapkérés (Hit)'
+      Font.Style = [fsBold]
+      ParentFont = False
+      TabOrder = 4
+      OnClick = BtnHitClick
+    end
+    object BtnStand: TButton
+      Left = 510
+      Height = 34
+      Top = 62
+      Width = 130
+      Caption = 'Megállás (Stand)'
+      Font.Style = [fsBold]
+      ParentFont = False
+      TabOrder = 5
+      OnClick = BtnStandClick
+    end
+    object BtnDouble: TButton
+      Left = 650
+      Height = 34
+      Top = 62
+      Width = 130
+      Caption = 'Duplázás (Double)'
+      Font.Style = [fsBold]
+      ParentFont = False
+      TabOrder = 6
+      OnClick = BtnDoubleClick
+    end
+    object BtnRefill: TButton
+      Left = 790
+      Height = 34
+      Top = 62
+      Width = 110
+      Caption = 'Újratöltés'
+      TabOrder = 7
+      OnClick = BtnRefillClick
+    end
+  end
+end

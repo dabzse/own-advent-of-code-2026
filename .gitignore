@@ -17,5 +17,14 @@ go/blackjack-gui
 go/main
 go/gui
 
+# Pascal / Lazarus
+pascal/blackjack
+pascal/blackjack-gui
+pascal/lazarus/BlackjackLazarus
+pascal/lazarus/lib/
+
+# Objects & compiler intermediates
+*.o
+
 # Other
 *.exe
