@@ -27,6 +27,10 @@ pascal/lazarus/lib/
 *.class
 *.jar
 
+# Swift
+swift/blackjack
+swift/blackjack-gui
+
 # Objects & compiler intermediates
 *.o
 

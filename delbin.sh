@@ -32,4 +32,7 @@ rm -rf pascal/lazarus/lib 2>/dev/null || true
 # 6. Kotlin (.jar és .class fájlok)
 rm -f kotlin/*.jar kotlin/*.class 2>/dev/null || true
 
+# 7. Swift (lefordított binárisok)
+rm -f swift/blackjack swift/blackjack-gui 2>/dev/null || true
+
 echo -e "\033[1;32m[delbin.sh]\033[0m A tisztítás sikeresen befejeződött! Minden bináris és build fájl eltávolítva."

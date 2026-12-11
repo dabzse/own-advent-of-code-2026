@@ -1,6 +1,6 @@
 # ♠ ♥ Blackjack (21) gyűjtemény ♦ ♣
 
-Blackjack (21) játék implementációk **10 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
+Blackjack (21) játék implementációk **11 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
 
 ## Támogatott nyelvek és mappák
 
@@ -16,12 +16,13 @@ Blackjack (21) játék implementációk **10 különböző programozási nyelven
 | **Go**         | `go/main.go`, `go/gui.go`                          | `cd go && go run .`                                                                              | `cd go && go run gui.go`                                                                                  |
 | **Pascal**     | `pascal/main.pas`, `pascal/gui.pas`, `lazarus/`    | `cd pascal && fpc -O2 main.pas -oblackjack && ./blackjack`                                       | `cd pascal && fpc -O2 gui.pas -oblackjack-gui && ./blackjack-gui`                                         |
 | **Kotlin**     | `kotlin/Blackjack.kt`, `kotlin/BlackjackGui.kt`    | `cd kotlin && kotlinc Blackjack.kt -include-runtime -d Blackjack.jar && java -jar Blackjack.jar` | `cd kotlin && kotlinc BlackjackGui.kt -include-runtime -d BlackjackGui.jar && java -jar BlackjackGui.jar` |
+| **Swift**      | `swift/main.swift`, `swift/gui.swift`              | `swift swift/main.swift`                                                                         | `swift swift/gui.swift`                                                                                   |
 
 ---
 
 ## Játékszabályok és funkciók
 
-Mind a **10 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
+Mind a **11 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
 
 1. **Választható pakliméret (Deck selection)**:
    - **1 pakli (52 lap)**: alapértelmezett választás a klasszikus egypaklis játékhoz.
@@ -170,6 +171,16 @@ java -jar Blackjack.jar
 cd kotlin
 kotlinc BlackjackGui.kt -include-runtime -d BlackjackGui.jar
 java -jar BlackjackGui.jar
+```
+
+### 11. Swift
+
+```bash
+# Konzolos (CLI):
+swift swift/main.swift
+
+# Grafikus (Web GUI):
+swift swift/gui.swift
 ```
 
 ---
