@@ -1,6 +1,6 @@
 # ♠ ♥ Blackjack (21) gyűjtemény ♦ ♣
 
-Blackjack (21) játék implementációk **11 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
+Blackjack (21) játék implementációk **12 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
 
 ## Támogatott nyelvek és mappák
 
@@ -17,12 +17,13 @@ Blackjack (21) játék implementációk **11 különböző programozási nyelven
 | **Pascal**     | `pascal/main.pas`, `pascal/gui.pas`, `lazarus/`    | `cd pascal && fpc -O2 main.pas -oblackjack && ./blackjack`                                       | `cd pascal && fpc -O2 gui.pas -oblackjack-gui && ./blackjack-gui`                                         |
 | **Kotlin**     | `kotlin/Blackjack.kt`, `kotlin/BlackjackGui.kt`    | `cd kotlin && kotlinc Blackjack.kt -include-runtime -d Blackjack.jar && java -jar Blackjack.jar` | `cd kotlin && kotlinc BlackjackGui.kt -include-runtime -d BlackjackGui.jar && java -jar BlackjackGui.jar` |
 | **Swift**      | `swift/main.swift`, `swift/gui.swift`              | `swift swift/main.swift`                                                                         | `swift swift/gui.swift`                                                                                   |
+| **C#**         | `csharp/Program.cs`, `csharp/Gui.cs`               | `dotnet run --project csharp`                                                                    | `dotnet run --project csharp -- --gui`                                                                    |
 
 ---
 
 ## Játékszabályok és funkciók
 
-Mind a **11 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
+Mind a **12 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
 
 1. **Választható pakliméret (Deck selection)**:
    - **1 pakli (52 lap)**: alapértelmezett választás a klasszikus egypaklis játékhoz.
@@ -183,6 +184,16 @@ swift swift/main.swift
 swift swift/gui.swift
 ```
 
+### 12. C\#
+
+```bash
+# Konzolos (CLI):
+dotnet run --project csharp
+
+# Grafikus (Web GUI):
+dotnet run --project csharp -- --gui
+```
+
 ---
 
 ## Takarítás és binárisok törlése (`delbin.sh`)
@@ -193,6 +204,7 @@ A projekt tartalmaz egy kényelmi karbantartó szkriptet ([`delbin.sh`](delbin.s
 - **Go**: `go/blackjack`, `go/blackjack-gui`, `go/main`, `go/gui`, `go/*.exe`
 - **Pascal**: `pascal/blackjack`, `pascal/blackjack-gui`, `pascal/*.o`, `pascal/*.ppu`
 - **Kotlin**: `*.class`, `*.jar` (pl. `Blackjack.jar`, `BlackjackGui.jar`)
+- **C#**: `csharp/bin/`, `csharp/obj/`
 
 Futtatás:
 

@@ -35,4 +35,7 @@ rm -f kotlin/*.jar kotlin/*.class 2>/dev/null || true
 # 7. Swift (lefordított binárisok)
 rm -f swift/blackjack swift/blackjack-gui 2>/dev/null || true
 
+# 8. C# (build könyvtárak és binárisok)
+rm -rf csharp/bin csharp/obj 2>/dev/null || true
+
 echo -e "\033[1;32m[delbin.sh]\033[0m A tisztítás sikeresen befejeződött! Minden bináris és build fájl eltávolítva."

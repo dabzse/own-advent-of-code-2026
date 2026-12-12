@@ -31,6 +31,10 @@ pascal/lazarus/lib/
 swift/blackjack
 swift/blackjack-gui
 
+# C# / .NET
+csharp/bin/
+csharp/obj/
+
 # Objects & compiler intermediates
 *.o
 
