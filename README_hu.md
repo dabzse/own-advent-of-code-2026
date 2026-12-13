@@ -1,29 +1,30 @@
 # ♠ ♥ Blackjack (21) gyűjtemény ♦ ♣
 
-Blackjack (21) játék implementációk **12 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
+Blackjack (21) játék implementációk **13 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
 
 ## Támogatott nyelvek és mappák
 
-| Nyelv          | Fő fájl(ok) – CLI \| GUI                           | Futtatás – CLI                                                                                   | Futtatás – GUI / Web GUI                                                                                  |
-| :------------- | :------------------------------------------------- | :----------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------- |
-| **Python**     | `python/main.py`, `python/gui.py`                  | `python3 python/main.py`                                                                         | `python3 python/gui.py`                                                                                   |
-| **JavaScript** | `javascript/blackjack.js`, `javascript/index.html` | `node javascript/blackjack.js`                                                                   | `javascript/index.html` *(böngészőben)*                                                                   |
-| **Lua**        | `lua/blackjack.lua`, `lua/blackjack_gui.lua`       | `lua lua/blackjack.lua`                                                                          | `lua lua/blackjack_gui.lua`                                                                               |
-| **Ruby**       | `ruby/blackjack.rb`, `ruby/gui.rb`                 | `ruby ruby/blackjack.rb`                                                                         | `ruby ruby/gui.rb`                                                                                        |
-| **PHP**        | `php/blackjack.php`, `php/gui.php`                 | `php php/blackjack.php`                                                                          | `php php/gui.php`                                                                                         |
-| **TypeScript** | `typescript/src/main.ts`, `typescript/src/gui.ts`  | `cd typescript && tsc && node dist/main.js`                                                      | `cd typescript && tsc && node dist/gui.js`                                                                |
-| **Dart**       | `dart/blackjack.dart`, `dart/gui.dart`             | `dart dart/blackjack.dart`                                                                       | `dart dart/gui.dart`                                                                                      |
-| **Go**         | `go/main.go`, `go/gui.go`                          | `cd go && go run .`                                                                              | `cd go && go run gui.go`                                                                                  |
-| **Pascal**     | `pascal/main.pas`, `pascal/gui.pas`, `lazarus/`    | `cd pascal && fpc -O2 main.pas -oblackjack && ./blackjack`                                       | `cd pascal && fpc -O2 gui.pas -oblackjack-gui && ./blackjack-gui`                                         |
-| **Kotlin**     | `kotlin/Blackjack.kt`, `kotlin/BlackjackGui.kt`    | `cd kotlin && kotlinc Blackjack.kt -include-runtime -d Blackjack.jar && java -jar Blackjack.jar` | `cd kotlin && kotlinc BlackjackGui.kt -include-runtime -d BlackjackGui.jar && java -jar BlackjackGui.jar` |
-| **Swift**      | `swift/main.swift`, `swift/gui.swift`              | `swift swift/main.swift`                                                                         | `swift swift/gui.swift`                                                                                   |
-| **C#**         | `csharp/Program.cs`, `csharp/Gui.cs`               | `dotnet run --project csharp`                                                                    | `dotnet run --project csharp -- --gui`                                                                    |
+| Nyelv          | Fő fájl(ok) – CLI \| GUI                             | Futtatás – CLI                                                                                   | Futtatás – GUI / Web GUI                                                                                  |
+| :------------- | :--------------------------------------------------- | :----------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------- |
+| **Python**     | `python/main.py`, `python/gui.py`                    | `python3 python/main.py`                                                                         | `python3 python/gui.py`                                                                                   |
+| **JavaScript** | `javascript/blackjack.js`, `javascript/index.html`   | `node javascript/blackjack.js`                                                                   | `javascript/index.html` *(böngészőben)*                                                                   |
+| **Lua**        | `lua/blackjack.lua`, `lua/blackjack_gui.lua`         | `lua lua/blackjack.lua`                                                                          | `lua lua/blackjack_gui.lua`                                                                               |
+| **Ruby**       | `ruby/blackjack.rb`, `ruby/gui.rb`                   | `ruby ruby/blackjack.rb`                                                                         | `ruby ruby/gui.rb`                                                                                        |
+| **PHP**        | `php/blackjack.php`, `php/gui.php`                   | `php php/blackjack.php`                                                                          | `php php/gui.php`                                                                                         |
+| **TypeScript** | `typescript/src/main.ts`, `typescript/src/gui.ts`    | `cd typescript && tsc && node dist/main.js`                                                      | `cd typescript && tsc && node dist/gui.js`                                                                |
+| **Dart**       | `dart/blackjack.dart`, `dart/gui.dart`               | `dart dart/blackjack.dart`                                                                       | `dart dart/gui.dart`                                                                                      |
+| **Go**         | `go/main.go`, `go/gui.go`                            | `cd go && go run .`                                                                              | `cd go && go run gui.go`                                                                                  |
+| **Pascal**     | `pascal/main.pas`, `pascal/gui.pas`, `lazarus/`      | `cd pascal && fpc -O2 main.pas -oblackjack && ./blackjack`                                       | `cd pascal && fpc -O2 gui.pas -oblackjack-gui && ./blackjack-gui`                                         |
+| **Kotlin**     | `kotlin/Blackjack.kt`, `kotlin/BlackjackGui.kt`      | `cd kotlin && kotlinc Blackjack.kt -include-runtime -d Blackjack.jar && java -jar Blackjack.jar` | `cd kotlin && kotlinc BlackjackGui.kt -include-runtime -d BlackjackGui.jar && java -jar BlackjackGui.jar` |
+| **Swift**      | `swift/main.swift`, `swift/gui.swift`                | `swift swift/main.swift`                                                                         | `swift swift/gui.swift`                                                                                   |
+| **C#**         | `csharp/Program.cs`, `csharp/Gui.cs`                 | `dotnet run --project csharp`                                                                    | `dotnet run --project csharp -- --gui`                                                                    |
+| **Java**       | `java/blackjack/Blackjack.java`, `BlackjackGui.java` | `java java/blackjack/Blackjack.java`                                                             | `java java/blackjack/BlackjackGui.java`                                                                   |
 
 ---
 
 ## Játékszabályok és funkciók
 
-Mind a **12 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
+Mind a **13 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
 
 1. **Választható pakliméret (Deck selection)**:
    - **1 pakli (52 lap)**: alapértelmezett választás a klasszikus egypaklis játékhoz.
@@ -194,6 +195,16 @@ dotnet run --project csharp
 dotnet run --project csharp -- --gui
 ```
 
+### 13. Java
+
+```bash
+# Konzolos (CLI):
+java java/blackjack/Blackjack.java
+
+# Grafikus (Swing GUI):
+java java/blackjack/BlackjackGui.java
+```
+
 ---
 
 ## Takarítás és binárisok törlése (`delbin.sh`)
@@ -203,7 +214,7 @@ A projekt tartalmaz egy kényelmi karbantartó szkriptet ([`delbin.sh`](delbin.s
 - **Python**: `__pycache__/`, `*.pyc`
 - **Go**: `go/blackjack`, `go/blackjack-gui`, `go/main`, `go/gui`, `go/*.exe`
 - **Pascal**: `pascal/blackjack`, `pascal/blackjack-gui`, `pascal/*.o`, `pascal/*.ppu`
-- **Kotlin**: `*.class`, `*.jar` (pl. `Blackjack.jar`, `BlackjackGui.jar`)
+- **Kotlin / Java**: `*.class`, `*.jar` (pl. `Blackjack.jar`, `BlackjackGui.jar`)
 - **C#**: `csharp/bin/`, `csharp/obj/`
 
 Futtatás:
