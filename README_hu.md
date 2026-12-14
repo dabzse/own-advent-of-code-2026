@@ -1,6 +1,6 @@
 # ♠ ♥ Blackjack (21) gyűjtemény ♦ ♣
 
-Blackjack (21) játék implementációk **13 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
+Blackjack (21) játék implementációk **14 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
 
 ## Támogatott nyelvek és mappák
 
@@ -19,12 +19,13 @@ Blackjack (21) játék implementációk **13 különböző programozási nyelven
 | **Swift**      | `swift/main.swift`, `swift/gui.swift`                | `swift swift/main.swift`                                                                         | `swift swift/gui.swift`                                                                                   |
 | **C#**         | `csharp/Program.cs`, `csharp/Gui.cs`                 | `dotnet run --project csharp`                                                                    | `dotnet run --project csharp -- --gui`                                                                    |
 | **Java**       | `java/blackjack/Blackjack.java`, `BlackjackGui.java` | `java java/blackjack/Blackjack.java`                                                             | `java java/blackjack/BlackjackGui.java`                                                                   |
+| **R**          | `r/blackjack.R`, `r/blackjack_gui.R`                 | `Rscript r/blackjack.R`                                                                          | `Rscript r/blackjack_gui.R`                                                                               |
 
 ---
 
 ## Játékszabályok és funkciók
 
-Mind a **13 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
+Mind a **14 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
 
 1. **Választható pakliméret (Deck selection)**:
    - **1 pakli (52 lap)**: alapértelmezett választás a klasszikus egypaklis játékhoz.
@@ -62,7 +63,7 @@ Mind a **13 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendsz
    - Ha az egyenleg elfogy, a játékosnak lehetősége van újratölteni ($1,000) vagy kilépni.
 10. **Vizuális felület**:
     - **CLI**: Egységes vízszintes 3 személyes asztal kártyadoboz-grafikával, ANSI színkódokkal (♠ ♥ ♦ ♣).
-    - **GUI**: Modern grafikus felületek (Tkinter, Web GUI, Zenity, Lazarus LCL, Swing) zöld kaszinó posztó asztallal és 3 személyes elrendezéssel.
+    - **GUI**: Modern grafikus felületek (Tkinter, Web GUI, Zenity, Lazarus LCL, Swing, Tcl/Tk) zöld kaszinó posztó asztallal és 3 személyes elrendezéssel.
 
 ---
 
@@ -203,6 +204,16 @@ java java/blackjack/Blackjack.java
 
 # Grafikus (Swing GUI):
 java java/blackjack/BlackjackGui.java
+```
+
+### 14. R
+
+```bash
+# Konzolos (CLI):
+Rscript r/blackjack.R
+
+# Grafikus (Tcl/Tk GUI):
+Rscript r/blackjack_gui.R
 ```
 
 ---
