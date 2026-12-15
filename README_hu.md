@@ -1,6 +1,6 @@
 # ♠ ♥ Blackjack (21) gyűjtemény ♦ ♣
 
-Blackjack (21) játék implementációk **14 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
+Blackjack (21) játék implementációk **15 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
 
 ## Támogatott nyelvek és mappák
 
@@ -20,12 +20,13 @@ Blackjack (21) játék implementációk **14 különböző programozási nyelven
 | **C#**         | `csharp/Program.cs`, `csharp/Gui.cs`                 | `dotnet run --project csharp`                                                                    | `dotnet run --project csharp -- --gui`                                                                    |
 | **Java**       | `java/blackjack/Blackjack.java`, `BlackjackGui.java` | `java java/blackjack/Blackjack.java`                                                             | `java java/blackjack/BlackjackGui.java`                                                                   |
 | **R**          | `r/blackjack.R`, `r/blackjack_gui.R`                 | `Rscript r/blackjack.R`                                                                          | `Rscript r/blackjack_gui.R`                                                                               |
+| **Julia**      | `julia/blackjack.jl`, `julia/gui.jl`                 | `julia julia/blackjack.jl`                                                                       | `julia julia/gui.jl`                                                                                      |
 
 ---
 
 ## Játékszabályok és funkciók
 
-Mind a **14 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
+Mind a **15 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
 
 1. **Választható pakliméret (Deck selection)**:
    - **1 pakli (52 lap)**: alapértelmezett választás a klasszikus egypaklis játékhoz.
@@ -214,6 +215,16 @@ Rscript r/blackjack.R
 
 # Grafikus (Tcl/Tk GUI):
 Rscript r/blackjack_gui.R
+```
+
+### 15. Julia
+
+```bash
+# Konzolos (CLI):
+julia julia/blackjack.jl
+
+# Grafikus (Web GUI):
+julia julia/gui.jl
 ```
 
 ---
