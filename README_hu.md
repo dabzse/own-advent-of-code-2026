@@ -1,6 +1,6 @@
 # ♠ ♥ Blackjack (21) gyűjtemény ♦ ♣
 
-Blackjack (21) játék implementációk **16 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
+Blackjack (21) játék implementációk **17 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
 
 ## Támogatott nyelvek és mappák
 
@@ -22,12 +22,13 @@ Blackjack (21) játék implementációk **16 különböző programozási nyelven
 | **R**          | `r/blackjack.R`, `r/blackjack_gui.R`                 | `Rscript r/blackjack.R`                                                                          | `Rscript r/blackjack_gui.R`                                                                               |
 | **Julia**      | `julia/blackjack.jl`, `julia/gui.jl`                 | `julia julia/blackjack.jl`                                                                       | `julia julia/gui.jl`                                                                                      |
 | **Bash**       | `bash/blackjack.sh`, `bash/blackjack_gui.sh`         | `bash bash/blackjack.sh`                                                                         | `bash bash/blackjack_gui.sh`                                                                              |
+| **Perl**       | `perl/blackjack.pl`, `perl/blackjack_gui.pl`         | `perl perl/blackjack.pl`                                                                         | `perl perl/blackjack_gui.pl`                                                                              |
 
 ---
 
 ## Játékszabályok és funkciók
 
-Mind a **16 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
+Mind a **17 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
 
 1. **Választható pakliméret (Deck selection)**:
    - **1 pakli (52 lap)**: alapértelmezett választás a klasszikus egypaklis játékhoz.
@@ -236,6 +237,16 @@ bash bash/blackjack.sh
 
 # Grafikus (Zenity GUI):
 bash bash/blackjack_gui.sh
+```
+
+### 17. Perl
+
+```bash
+# Konzolos (CLI):
+perl perl/blackjack.pl
+
+# Grafikus (Perl/Tk GUI):
+perl perl/blackjack_gui.pl
 ```
 
 ---
