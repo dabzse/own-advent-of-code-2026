@@ -1,6 +1,6 @@
 # ♠ ♥ Blackjack (21) gyűjtemény ♦ ♣
 
-Blackjack (21) játék implementációk **17 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
+Blackjack (21) játék implementációk **18 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
 
 ## Támogatott nyelvek és mappák
 
@@ -23,12 +23,13 @@ Blackjack (21) játék implementációk **17 különböző programozási nyelven
 | **Julia**      | `julia/blackjack.jl`, `julia/gui.jl`                 | `julia julia/blackjack.jl`                                                                       | `julia julia/gui.jl`                                                                                      |
 | **Bash**       | `bash/blackjack.sh`, `bash/blackjack_gui.sh`         | `bash bash/blackjack.sh`                                                                         | `bash bash/blackjack_gui.sh`                                                                              |
 | **Perl**       | `perl/blackjack.pl`, `perl/blackjack_gui.pl`         | `perl perl/blackjack.pl`                                                                         | `perl perl/blackjack_gui.pl`                                                                              |
+| **Elixir**     | `elixir/blackjack.exs`, `elixir/gui.exs`             | `elixir elixir/blackjack.exs`                                                                    | `elixir elixir/gui.exs`                                                                                   |
 
 ---
 
 ## Játékszabályok és funkciók
 
-Mind a **17 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
+Mind a **18 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
 
 1. **Választható pakliméret (Deck selection)**:
    - **1 pakli (52 lap)**: alapértelmezett választás a klasszikus egypaklis játékhoz.
@@ -247,6 +248,16 @@ perl perl/blackjack.pl
 
 # Grafikus (Perl/Tk GUI):
 perl perl/blackjack_gui.pl
+```
+
+### 18. Elixir
+
+```bash
+# Konzolos (CLI):
+elixir elixir/blackjack.exs
+
+# Grafikus (Web GUI):
+elixir elixir/gui.exs
 ```
 
 ---
