@@ -1,6 +1,6 @@
 # ♠ ♥ Blackjack (21) gyűjtemény ♦ ♣
 
-Blackjack (21) játék implementációk **18 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
+Blackjack (21) játék implementációk **19 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
 
 ## Támogatott nyelvek és mappák
 
@@ -24,12 +24,13 @@ Blackjack (21) játék implementációk **18 különböző programozási nyelven
 | **Bash**       | `bash/blackjack.sh`, `bash/blackjack_gui.sh`         | `bash bash/blackjack.sh`                                                                         | `bash bash/blackjack_gui.sh`                                                                              |
 | **Perl**       | `perl/blackjack.pl`, `perl/blackjack_gui.pl`         | `perl perl/blackjack.pl`                                                                         | `perl perl/blackjack_gui.pl`                                                                              |
 | **Elixir**     | `elixir/blackjack.exs`, `elixir/gui.exs`             | `elixir elixir/blackjack.exs`                                                                    | `elixir elixir/gui.exs`                                                                                   |
+| **Clojure**    | `clojure/blackjack.clj`, `clojure/blackjack_gui.clj` | `clojure -M clojure/blackjack.clj` *(vagy `bb clojure/blackjack.clj`)*                           | `clojure -M clojure/blackjack_gui.clj`                                                                    |
 
 ---
 
 ## Játékszabályok és funkciók
 
-Mind a **18 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
+Mind a **19 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
 
 1. **Választható pakliméret (Deck selection)**:
    - **1 pakli (52 lap)**: alapértelmezett választás a klasszikus egypaklis játékhoz.
@@ -258,6 +259,24 @@ elixir elixir/blackjack.exs
 
 # Grafikus (Web GUI):
 elixir elixir/gui.exs
+```
+
+### 19. Clojure
+
+```bash
+clojure clojure/blackjack.clj
+
+# vagy hivatalos tools.deps CLI-vel:
+clj -M clojure/blackjack.clj
+
+# Babashka használatával:
+bb clojure/blackjack.clj
+
+# Grafikus (Swing GUI):
+clojure clojure/blackjack_gui.clj
+
+# vagy:
+clj -M clojure/blackjack_gui.clj
 ```
 
 ---
