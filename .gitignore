@@ -23,7 +23,7 @@ pascal/blackjack-gui
 pascal/lazarus/BlackjackLazarus
 pascal/lazarus/lib/
 
-# Kotlin / Java
+# Kotlin / Java / Scala
 *.class
 *.jar
 

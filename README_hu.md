@@ -1,6 +1,6 @@
 # ♠ ♥ Blackjack (21) gyűjtemény ♦ ♣
 
-Blackjack (21) játék implementációk **19 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
+Blackjack (21) játék implementációk **20 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
 
 ## Támogatott nyelvek és mappák
 
@@ -25,12 +25,13 @@ Blackjack (21) játék implementációk **19 különböző programozási nyelven
 | **Perl**       | `perl/blackjack.pl`, `perl/blackjack_gui.pl`         | `perl perl/blackjack.pl`                                                                         | `perl perl/blackjack_gui.pl`                                                                              |
 | **Elixir**     | `elixir/blackjack.exs`, `elixir/gui.exs`             | `elixir elixir/blackjack.exs`                                                                    | `elixir elixir/gui.exs`                                                                                   |
 | **Clojure**    | `clojure/blackjack.clj`, `clojure/blackjack_gui.clj` | `clojure -M clojure/blackjack.clj` *(vagy `bb clojure/blackjack.clj`)*                           | `clojure -M clojure/blackjack_gui.clj`                                                                    |
+| **Scala**      | `scala/Blackjack.scala`, `scala/BlackjackGui.scala`  | `scala -nc scala/Blackjack.scala`                                                                | `scala -nc scala/BlackjackGui.scala`                                                                      |
 
 ---
 
 ## Játékszabályok és funkciók
 
-Mind a **19 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
+Mind a **20 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
 
 1. **Választható pakliméret (Deck selection)**:
    - **1 pakli (52 lap)**: alapértelmezett választás a klasszikus egypaklis játékhoz.
@@ -277,6 +278,16 @@ clojure clojure/blackjack_gui.clj
 
 # vagy:
 clj -M clojure/blackjack_gui.clj
+```
+
+### 20. Scala
+
+```bash
+# Konzolos (CLI):
+scala -nc scala/Blackjack.scala
+
+# Grafikus (Swing GUI):
+scala -nc scala/BlackjackGui.scala
 ```
 
 ---

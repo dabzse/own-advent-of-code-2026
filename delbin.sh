@@ -41,4 +41,7 @@ rm -rf csharp/bin csharp/obj 2>/dev/null || true
 # 9. Java (.class fájlok és .jar-ok)
 rm -f java/*.class java/**/*.class java/*.jar java/**/*.jar 2>/dev/null || true
 
+# 10. Scala (lefordított .class fájlok vagy cache)
+rm -f scala/*.class 2>/dev/null || true
+
 echo -e "\033[1;32m[delbin.sh]\033[0m A tisztítás sikeresen befejeződött! Minden bináris és build fájl eltávolítva."
