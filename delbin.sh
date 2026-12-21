@@ -44,4 +44,7 @@ rm -f java/*.class java/**/*.class java/*.jar java/**/*.jar 2>/dev/null || true
 # 10. Scala (lefordított .class fájlok vagy cache)
 rm -f scala/*.class 2>/dev/null || true
 
+# 11. C binárisok és tárgykódok
+rm -f c/blackjack c/blackjack-gui c/*.o 2>/dev/null || true
+
 echo -e "\033[1;32m[delbin.sh]\033[0m A tisztítás sikeresen befejeződött! Minden bináris és build fájl eltávolítva."

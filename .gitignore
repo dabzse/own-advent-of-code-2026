@@ -35,6 +35,10 @@ swift/blackjack-gui
 csharp/bin/
 csharp/obj/
 
+# Binaries & executables
+c/blackjack
+c/blackjack-gui
+
 # Objects & compiler intermediates
 *.o
 
