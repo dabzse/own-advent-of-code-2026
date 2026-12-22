@@ -47,4 +47,8 @@ rm -f scala/*.class 2>/dev/null || true
 # 11. C binárisok és tárgykódok
 rm -f c/blackjack c/blackjack-gui c/*.o 2>/dev/null || true
 
+# 12. Zig (binárisok és gyorsítótárak)
+rm -f zig/main zig/gui zig/*.o zig/*.exe 2>/dev/null || true
+rm -rf zig/zig-cache zig/zig-out 2>/dev/null || true
+
 echo -e "\033[1;32m[delbin.sh]\033[0m A tisztítás sikeresen befejeződött! Minden bináris és build fájl eltávolítva."

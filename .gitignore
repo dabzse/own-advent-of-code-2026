@@ -39,6 +39,15 @@ csharp/obj/
 c/blackjack
 c/blackjack-gui
 
+# Zig
+zig-cache/
+zig-out/
+zig/gui
+zig/main
+zig/zig-cache/
+zig/zig-out/
+
+
 # Objects & compiler intermediates
 *.o
 
