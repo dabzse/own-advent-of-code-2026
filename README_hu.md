@@ -1,6 +1,6 @@
 # ♠ ♥ Blackjack (21) gyűjtemény ♦ ♣
 
-Blackjack (21) játék implementációk **22 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
+Blackjack (21) játék implementációk **23 különböző programozási nyelven**, egységes kaszinó szabályrendszerrel, zsetonkezeléssel és mindegyikhez konzolos (CLI) és grafikus (GUI / Web GUI) felülettel.
 
 ## Támogatott nyelvek és mappák
 
@@ -28,12 +28,13 @@ Blackjack (21) játék implementációk **22 különböző programozási nyelven
 | **Scala**      | `scala/Blackjack.scala`, `scala/BlackjackGui.scala`  | `scala -nc scala/Blackjack.scala`                                                                | `scala -nc scala/BlackjackGui.scala`                                                                      |
 | **C**          | `c/main.c`, `c/gui.c`                                | `cd c && make && ./blackjack`                                                                    | `cd c && make gui && ./blackjack-gui`                                                                     |
 | **Zig**        | `zig/main.zig`, `zig/gui.zig`                        | `zig run zig/main.zig`                                                                           | `zig run zig/gui.zig`                                                                                     |
+| **C++**        | `cpp/main.cpp`, `cpp/gui.cpp`                        | `cd cpp && make && ./blackjack`                                                                  | `cd cpp && make gui && ./blackjack-gui`                                                                   |
 
 ---
 
 ## Játékszabályok és funkciók
 
-Mind a **22 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
+Mind a **23 megvalósítás** azonos, szigorú kaszinó Blackjack szabályrendszert követ:
 
 1. **Választható pakliméret (Deck selection)**:
    - **1 pakli (52 lap)**: alapértelmezett választás a klasszikus egypaklis játékhoz.
@@ -312,6 +313,16 @@ zig run zig/main.zig
 zig run zig/gui.zig
 ```
 
+### 23. C++
+
+```bash
+# Konzolos (CLI):
+cd cpp && make && ./blackjack
+
+# Grafikus (GTK 3 GUI):
+cd cpp && make gui && ./blackjack-gui
+```
+
 ---
 
 ## Takarítás és binárisok törlése (`delbin.sh`)
@@ -323,7 +334,7 @@ A projekt tartalmaz egy kényelmi karbantartó szkriptet ([`delbin.sh`](delbin.s
 - **Pascal**: `pascal/blackjack`, `pascal/blackjack-gui`, `pascal/*.o`, `pascal/*.ppu`
 - **Kotlin / Java**: `*.class`, `*.jar` (pl. `Blackjack.jar`, `BlackjackGui.jar`)
 - **C#**: `csharp/bin/`, `csharp/obj/`
-- **C**: `c/blackjack`, `c/blackjack-gui`, tárgykódok (`*.o`)
+- **C / C++**: `c/blackjack`, `c/blackjack-gui`, `cpp/blackjack`, `cpp/blackjack-gui`, tárgykódok (`*.o`)
 - **Zig**: lefordított futtatható állományok és gyorsítótárak (`zig-cache/`, `zig-out/`)
 
 Futtatás:

@@ -39,6 +39,9 @@ csharp/obj/
 c/blackjack
 c/blackjack-gui
 
+cpp/blackjack
+cpp/blackjack-gui
+
 # Zig
 zig-cache/
 zig-out/
