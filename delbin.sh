@@ -52,4 +52,7 @@ rm -f cpp/blackjack cpp/blackjack-gui cpp/*.o 2>/dev/null || true
 rm -f zig/main zig/gui zig/*.o zig/*.exe 2>/dev/null || true
 rm -rf zig/zig-cache zig/zig-out 2>/dev/null || true
 
+# 13. Rust (target könyvtár)
+rm -rf rust/target 2>/dev/null || true
+
 echo -e "\033[1;32m[delbin.sh]\033[0m A tisztítás sikeresen befejeződött! Minden bináris és build fájl eltávolítva."

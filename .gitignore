@@ -50,6 +50,10 @@ zig/main
 zig/zig-cache/
 zig/zig-out/
 
+# Rust
+!rust/src/bin/
+target/
+rust/target/
 
 # Objects & compiler intermediates
 *.o
