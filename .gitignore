@@ -35,7 +35,7 @@ swift/blackjack-gui
 csharp/bin/
 csharp/obj/
 
-# Binaries & executables
+# C/CPP Binaries & executables
 c/blackjack
 c/blackjack-gui
 
@@ -55,8 +55,14 @@ zig/zig-out/
 target/
 rust/target/
 
+# Haskell
+haskell/blackjack
+haskell/blackjack-gui
+
 # Objects & compiler intermediates
 *.o
+*.hi
+*.ppu
 
 # Other
 *.exe

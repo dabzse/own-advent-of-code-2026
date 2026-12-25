@@ -55,4 +55,7 @@ rm -rf zig/zig-cache zig/zig-out 2>/dev/null || true
 # 13. Rust (target könyvtár)
 rm -rf rust/target 2>/dev/null || true
 
+# 14. Haskell (bináris, .o és .hi fájlok)
+rm -f haskell/blackjack haskell/blackjack-gui haskell/*.o haskell/*.hi 2>/dev/null || true
+
 echo -e "\033[1;32m[delbin.sh]\033[0m A tisztítás sikeresen befejeződött! Minden bináris és build fájl eltávolítva."
