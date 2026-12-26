@@ -353,7 +353,7 @@ const String htmlPage = r"""<!DOCTYPE html>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>♠ ♥ Blackjack Kaszinó (21) ♦ ♣ - Dart</title>
-<meta name="author" content="Mihaly Nyilas, @dabzse, @mnyilas, @mny">
+<meta name="author" content="Mihaly Nyilas, @dabzse, @mny, @mnyilas">
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, sans-serif; }
   body { background: radial-gradient(circle at center, #0d5c35 0%, #062b19 100%); color: #fff; min-height: 100vh; display: flex; flex-direction: column; align-items: center; padding: 18px; }

@@ -527,7 +527,7 @@ if ($uri === '/' || php_sapi_name() === 'cli-server') {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>♠ ♥ Blackjack Casino (21) ♦ ♣</title>
-    <meta name="author" content="@dabzse, @mny, @mnyilas">
+    <meta name="author" content="Mihaly Nyilas, @dabzse, @mny, @mnyilas">
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;

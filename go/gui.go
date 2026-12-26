@@ -548,7 +548,7 @@ const htmlPage = `<!DOCTYPE html>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>♠ ♥ Blackjack Casino (21) ♦ ♣</title>
-<meta name="author" content="Mihaly Nyilas, @dabzse, @mnyilas, @mny">
+<meta name="author" content="Mihaly Nyilas, @dabzse, @mny, @mnyilas">
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;

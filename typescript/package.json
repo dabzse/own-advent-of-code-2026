@@ -12,7 +12,7 @@
     "blackjack",
     "typescript"
   ],
-  "author": "",
+  "author": "Mihaly Nyilas, @dabzse, @mny, @mnyilas",
   "license": "MIT",
   "devDependencies": {
     "@types/node": "^26.6.6"

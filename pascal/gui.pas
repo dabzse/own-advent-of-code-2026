@@ -684,6 +684,7 @@ const
 '<meta charset="UTF-8">' + LineEnding +
 '<meta name="viewport" content="width=device-width, initial-scale=1">' + LineEnding +
 '<title>♠ ♥ Blackjack Casino (21) ♦ ♣</title>' + LineEnding +
+'<meta name="author" content="Mihaly Nyilas, @dabzse, @mny, @mnyilas">' + LineEnding +
 '<style>' + LineEnding +
 '  * { box-sizing: border-box; margin: 0; padding: 0; }' + LineEnding +
 '  body { font-family: ''Segoe UI'', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;' + LineEnding +
