@@ -347,11 +347,21 @@ cd haskell && ghc -O2 -threaded BlackjackGui.hs -o blackjack-gui && ./blackjack-
 
 ---
 
+## Nyelvek összehasonlítása és rendezése
+
+A projekt gyökérkönyvtárában két dedikált elemző fájl található a 25 nyelv összehasonlítására:
+
+1. **[`orderby_hardness.txt`](orderby_hardness.txt)**: A nyelvek nehézségi sorrendje a legkönnyebbtől a legnehezebbig (tanulási görbe, szintaxis, memóriakezelés és paradigmák alapján).
+2. **[`orderby_popularity.txt`](orderby_popularity.txt)**: A nyelvek globális népszerűségi sorrendje (TIOBE Index, GitHub Octoverse, Stack Overflow felmérések és piaci jelenlét alapján).
+
+---
+
 ## Takarítás és binárisok törlése (`delbin.sh`)
 
 A projekt tartalmaz egy kényelmi karbantartó szkriptet ([`delbin.sh`](delbin.sh)), amellyel egyetlen paranccsal eltávolítható az összes fordítási melléktermék:
 
 - **Python**: `__pycache__/`, `*.pyc`
+- **TypeScript**: `typescript/dist/`
 - **Go**: `go/blackjack`, `go/blackjack-gui`, `go/main`, `go/gui`, `go/*.exe`
 - **Pascal**: `pascal/blackjack`, `pascal/blackjack-gui`, `pascal/*.o`, `pascal/*.ppu`
 - **Kotlin / Java**: `*.class`, `*.jar` (pl. `Blackjack.jar`, `BlackjackGui.jar`)

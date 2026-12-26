@@ -1,0 +1,177 @@
+================================================================================
+A 25 PROGRAMOZÁSI NYELV NÉPSZERŰSÉG SZERINTI SORRENDJE (A LEGELSŐ A LEGNÉPSZERŰBB)
+================================================================================
+A lista a globális iparági felmérések és indexek (TIOBE Index, GitHub Octoverse,
+Stack Overflow Developer Survey, IEEE Spectrum és a munkaerőpiaci kereslet)
+összesített adatai alapján rangsorolja a projektben szereplő 25 nyelvet.
+
+--------------------------------------------------------------------------------
+I. TIER: A VILÁG LEGNÉPSZERŰBB, PIACVEZETŐ PROGRAMOZÁSI NYELVEI (TOP 1-5)
+--------------------------------------------------------------------------------
+ 1. Python
+    - Pozíció: Globális #1
+    - Területek: Mesterséges intelligencia (AI / Machine Learning), adattudomány,
+      webfejlesztés, automatizáció, oktatás és általános szkriptelés.
+    - Miért piacvezető: Egyszerűsége és a PyTorch, TensorFlow, Pandas, NumPy
+      ökoszisztéma miatt az AI-robbanás abszolút nyertese.
+
+ 2. JavaScript
+    - Pozíció: Globális #2 (a GitHubon évek óta a leggyakoribb nyelv)
+    - Területek: A modern web böngészőoldali (Frontend) kizárólagos nyelve,
+      a Node.js révén pedig a szerveroldal egyik legfontosabb technológiája.
+    - Miért piacvezető: Nincs weblap vagy webes alkalmazás JavaScript nélkül.
+
+ 3. Java
+    - Pozíció: Globális #3
+    - Területek: Vállalati banki és pénzügyi rendszerek (Enterprise), Android
+      alkalmazások alapjai, felhőalapú mikroszolgáltatások (Spring Boot).
+    - Miért piacvezető: Évtizedek óta a világ legstabilabb és legelterjedtebb
+      vállalati szoftveres alapköve ("Write once, run anywhere").
+
+ 4. C
+    - Pozíció: Globális #4
+    - Területek: Operációs rendszerek magjai (Linux kernel, Windows, macOS),
+      beágyazott rendszerek, mikrokontrollerek, hardverközeli meghajtók és IoT.
+    - Miért piacvezető: A modern számítástechnika fundamentuma; minden jelentős
+      runtime és fordító C-re épül.
+
+ 5. C++
+    - Pozíció: Globális #5
+    - Területek: Játékfejlesztés (Unreal Engine), nagy teljesítményű grafika,
+      pénzügyi kereskedési motorok (HFT), autóipari szoftverek és AI-infrastruktúra.
+    - Miért piacvezető: Maximális hardverközeli sebesség és absztrakciós képesség
+      ott, ahol minden mikromásodperc számít.
+
+--------------------------------------------------------------------------------
+II. TIER: MASSZÍV IPARI ÉS WEBES ELTERJEDTSÉG (TOP 6-10)
+--------------------------------------------------------------------------------
+ 6. C#
+    - Pozíció: Globális #6
+    - Területek: Vállalati .NET architektúrák, Microsoft Azure felhőszolgáltatások,
+      valamint a világ legnépszerűbb játékmotorja, a Unity.
+    - Miért: Kiemelkedő ergonómia, sokoldalúság és a Microsoft erős támogatása.
+
+ 7. TypeScript
+    - Pozíció: Globális #7 (a leggyorsabban növekvő enterprise nyelv)
+    - Területek: Nagyvállalati frontend és full-stack fejlesztés (React, Angular, Vue, Next.js).
+    - Miért: A modern webfejlesztés tényleges ipari szabványává vált, felváltva
+      a sima JavaScriptet a komoly projektekben.
+
+ 8. PHP
+    - Pozíció: Globális #8
+    - Területek: Szerveroldali webfejlesztés. A világ weboldalainak ~75%-a PHP-t
+      használ (WordPress, Drupal, Laravel, Symfony, Wikipedia).
+    - Miért: Páratlanul olcsó, gyors üzemeltetés és gigantikus meglévő kódbázis.
+
+ 9. Go (Golang)
+    - Pozíció: Globális #9
+    - Területek: Felhőinfrastruktúra, mikroszolgáltatások, DevOps és hálózati eszközök.
+    - Miért: A Kubernetes, Docker, Terraform és Prometheus mind Go-ban íródtak;
+      a modern cloud-native világ alapnyelve.
+
+10. Bash (Shell)
+    - Pozíció: Globális #10
+    - Területek: Rendszeradminisztráció, Linux/Unix szerverüzemeltetés, CI/CD pipeline-ok,
+      konténer indító szkriptek.
+    - Miért: Minden Linux szerveren ott van; a DevOps mérnökök nélkülözhetetlen eszköze.
+
+--------------------------------------------------------------------------------
+III. TIER: MODERN ÉS SPECIALIZÁLT KEDVENCEK (TOP 11-16)
+--------------------------------------------------------------------------------
+11. Rust
+    - Pozíció: Globális #11 (évek óta a "legkedveltebb nyelv" a Stack Overflow-n)
+    - Területek: Rendszerprogramozás, Linux kernel modulok, webböngészők (Firefox),
+      nagy sebességű webes tooling és kriptográfia.
+    - Miért: Garantált memóriabiztonság szemétgyűjtő nélkül; egyre több C/C++ kódot vált ki.
+
+12. Kotlin
+    - Pozíció: Globális #12
+    - Területek: A Google által hivatalosan preferált első számú Android fejlesztői nyelv,
+      továbbá egyre népszerűbb a backend Java kiváltására is.
+    - Miért: Teljes Java kompatibilitás sokkal modernebb, biztonságosabb szintaxissal.
+
+13. Swift
+    - Pozíció: Globális #13
+    - Területek: Az Apple teljes ökoszisztémája (iOS, macOS, watchOS, tvOS, visionOS).
+    - Miért: iPhone és Mac fejlesztéshez elengedhetetlen és kizárólagos zászlóshajó.
+
+14. Ruby
+    - Pozíció: Globális #14
+    - Területek: Gyors startup és webfejlesztés a Ruby on Rails segítségével (GitHub, Shopify).
+    - Miért: Kiemelkedő fejlesztői produktivitás és kiforrott webes ökoszisztéma.
+
+15. R
+    - Pozíció: Globális #15
+    - Területek: Akadémiai kutatás, statisztika, biostatisztika, pénzügyi modellezés.
+    - Miért: A statisztikai tudományos világ és adatelemzés standard eszköze.
+
+16. Dart
+    - Pozíció: Globális #16
+    - Területek: Mobil, web és asztali keresztplatformos alkalmazások a Google Flutter keretrendszerével.
+    - Miért: A Flutter népszerűségének köszönhetően ugrásszerűen nőtt a használata.
+
+--------------------------------------------------------------------------------
+IV. TIER: DEDIKÁLT ÉS SPECIALIZÁLT KÖZÖSSÉGEK (TOP 17-21)
+--------------------------------------------------------------------------------
+17. Scala
+    - Pozíció: Globális #17
+    - Területek: Big Data adatfeldolgozás (Apache Spark, Apache Kafka), nagy áteresztőképességű
+      reaktív backend rendszerek.
+    - Miért: A gigantikus adatfolyamok feldolgozásának vezető JVM nyelve.
+
+18. Lua
+    - Pozíció: Globális #18
+    - Területek: Játékfejlesztési szkriptek (Roblox, World of Warcraft), Neovim konfiguráció,
+      beágyazott eszközök, Redis szkriptek, Nginx modulok.
+    - Miért: Extrém kicsi méret és világrekorder sebességű JIT (LuaJIT).
+
+19. Perl
+    - Pozíció: Globális #19
+    - Területek: Történelmi rendszeradminisztráció, szövegfeldolgozás, bioinformatika,
+      régi vállalati infrastruktúrák karbantartása.
+    - Miért: A korai internet és a Linux rendszerek alapja, stabil örökséggel.
+
+20. Pascal (Free Pascal / Lazarus)
+    - Pozíció: Globális #20
+    - Területek: Keresztplatformos natív asztali GUI alkalmazások (Lazarus), oktatás,
+      beágyazott és ipari mérnöki szoftverek (Delphi örökség).
+    - Miért: Rendkívül gyors fordítás, natív gépikód-előállítás külső futtatókörnyezet
+      nélkül, hűséges nemzetközi fejlesztői közösség.
+
+21. Julia
+    - Pozíció: Globális #21
+    - Területek: Tudományos számítások, numerikus lineáris algebra, kvantumfizikai
+      és klímamodellezés, gépi tanulás.
+    - Miért: Megoldja a "két nyelv problémáját": olyan gyors, mint a C, de olyan
+      könnyen írható, mint a Python.
+
+--------------------------------------------------------------------------------
+V. TIER: ELIT FUNKCIONÁLIS, KÍSÉRLETI ÉS RENDSZERNYELVEK (TOP 22-25)
+--------------------------------------------------------------------------------
+22. Haskell
+    - Pozíció: Globális #22
+    - Területek: Fordítóprogramok írása, kriptovaluta magok (Cardano), pénzügyi
+      kockázatelemzés, egyetemi funkcionális kutatás.
+    - Miért: A tiszta funkcionális programozás világítótornya; szinte minden modern
+      nyelv típusrendszerére hatással volt.
+
+23. Elixir
+    - Pozíció: Globális #23
+    - Területek: Valós idejű, masszívan skálázódó webes kommunikáció (Phoenix framework,
+      Discord csevegőmotor, telekommunikáció).
+    - Miért: Az Erlang BEAM virtuális gépének verhetetlen megbízhatóságát ötvözi
+      egy élvezetes, modern szintaxissal.
+
+24. Clojure
+    - Pozíció: Globális #24
+    - Területek: Fintech, banki tranzakciók, adatfolyam-elemzés a JVM platformon.
+    - Miért: A világ legnépszerűbb modern Lispje; az adatközpontú és mellékhatásmentes
+      programozás mesterműve.
+
+25. Zig
+    - Pozíció: Globális #25 (a legújabb, meredeken felfutó csillag)
+    - Területek: Modern rendszerszoftverek, beágyazott mikrokontrollerek, a Bun
+      JavaScript runtime alapjai, C/C++ eszköztár kiváltása.
+    - Miért: Fiatal nyelv (még nem érte el az 1.0-t), de zseniális fordítójával
+      és egyszerűségével a C legígéretesebb modern trónkövetelője.
+================================================================================

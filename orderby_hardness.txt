@@ -1,0 +1,134 @@
+================================================================================
+A 25 PROGRAMOZÁSI NYELV NEHÉZSÉG SZERINTI SORRENDJE (A LEGELSŐ A LEGKÖNNYEBB)
+================================================================================
+A lista a tanulási görbe, a szintaxis összetettsége, a memóriakezelés és a
+programozási paradigmák alapján rangsorolja a projektben megvalósított 25 nyelvet.
+
+--------------------------------------------------------------------------------
+I. TIER: KEZDŐBARÁT / KÖNNYEN TANULHATÓ NYELVEK
+--------------------------------------------------------------------------------
+ 1. Python
+    - Miért könnyű: Tiszta, pszeudokód-szerű szintaxis, nincs szükség pontosvesszőkre
+      vagy kapcsos zárójelekre. Dinamikusan típusos, automata memóriakezelés (GC),
+      és szinte minden feladatra létezik beépített vagy egyszerű külső csomag.
+
+ 2. JavaScript
+    - Miért könnyű: Minden böngészőben azonnal futtatható telepítés nélkül, laza
+      típusrendszer, azonnali vizuális visszajelzés a webes felületeken.
+
+ 3. Lua
+    - Miért könnyű: Rendkívül minimalista nyelv (mindössze ~20 kulcsszó). Egyetlen
+      fő összetett adatstruktúrája a tábla (table), beágyazásra és szkriptelésre tervezve.
+
+ 4. Ruby
+    - Miért könnyű: A programozói boldogságra és olvashatóságra tervezték ("legkisebb
+      meglepetés elve"). Elegáns, kifejező objektumorientált szintaxis.
+
+ 5. PHP
+    - Miért könnyű: Alacsony belépési küszöb, webre termett. Nagyon elnéző
+      típuskezelés, közvetlenül HTML-be ágyazható, hatalmas globális tudásbázis.
+
+--------------------------------------------------------------------------------
+II. TIER: KÖZEPESEN KÖNNYŰ / KÉNYELMES NYELVEK (TÍPUSBIZTONSÁG, JÓ ESZKÖZÖK)
+--------------------------------------------------------------------------------
+ 6. TypeScript
+    - Miért: A JavaScript egyszerűségét ötvözi az opcionális statikus típusokkal,
+      kiváló fejlesztői kódkiegészítést és korai hibajelzést adva anélkül, hogy
+      bonyolult memóriakezelést igényelne.
+
+ 7. Dart
+    - Miért: Ismerős, C/Java-szerű objektumorientált szintaxis. Tiszta struktúra,
+      nincs rejtett meglepetés, a Flutter keretrendszerrel kifejezetten élvezetes.
+
+ 8. Go (Golang)
+    - Miért: A Google mérnökei a szándékos egyszerűségre tervezték. Minimális
+      kulcsszókészlet, nincs osztályöröklődés, nincsenek bonyolult sablonok,
+      gyors fordítás és beépített kényelmes párhuzamosság (goroutines).
+
+ 9. Pascal (Free Pascal / Lazarus)
+    - Miért: Eredetileg kifejezetten a programozás oktatására hozták létre!
+      Angol szavakhoz hasonló, olvasható kulcsszavak (begin / end), tiszta
+      moduláris struktúra, szigorú, de logikus és könnyen érthető típusrendszer.
+
+10. Kotlin
+    - Miért: Modern, tömör szintaxis, amely megszünteti a Java felesleges
+      hosszadalmasságát. Beépített null-biztonság (null safety), intuitív lambda kifejezések.
+
+11. Swift
+    - Miért: Az Apple modern nyelve; elegáns, biztonságos és kifejező szintaxis,
+      erős típuslevezetés (type inference), modern memóriakezelés (ARC).
+
+12. C#
+    - Miért: Magas szintű, átgondolt objektumorientált nyelv a .NET keretrendszerben.
+      Automata szemétgyűjtő (GC), gazdag szabványos könyvtár és remek fejlesztői eszközök.
+
+13. Java
+    - Miért: Bár szigorú és több gépelést igényel (verbózus OOP), rendkívül
+      következetes, megbízható és mentes a mutatókkal kapcsolatos veszélyektől.
+
+14. R
+    - Miért: Statisztikusoknak és adatelemzőknek készült. Egyszerű szkriptelésre
+      kiváló, bár a vektorizált műveletek és az 1-alapú indexelés a klasszikus
+      programozóknak némi megszokást igényel.
+
+15. Julia
+    - Miért: A Pythonhoz hasonló magas szintű szintaxis ötvöződik a C sebességével.
+      A többszörös dispatch (multiple dispatch) és típusstabilitás megértése
+      azonban mélyebb ismereteket követel.
+
+--------------------------------------------------------------------------------
+III. TIER: KÖZEPESEN NEHÉZ / KÜLÖNLEGES PARADIGMÁT IGÉNYLŐ NYELVEK
+--------------------------------------------------------------------------------
+16. Bash (Shell)
+    - Miért nehéz: Szokatlan szintaktikai szabályok, szigorú szóköz-érzékenység,
+      idézőjelezési csapdák, hiányzó komplex adatstruktúrák, hibakezelési nehézségek.
+
+17. Perl
+    - Miért nehéz: "Több mint egyféleképpen lehet csinálni" elv (TMTOWTDI).
+      Kriptikus speciális változók ($_, @_), tömör reguláris kifejezések,
+      könnyű nehezen olvasható "write-only" kódot írni.
+
+18. Elixir
+    - Miért nehéz: Teljes szemléletváltást követel: tiszta funkcionális programozás,
+      változtathatatlan (immutable) adatok, mintaillesztés (pattern matching),
+      és az Erlang OTP aktor-modell alapú párhuzamossága.
+
+19. Clojure
+    - Miért nehéz: Lisp dialektus rengeteg zárójellel és prefix jelöléssel.
+      Funkcionális paradigma, makrórendszer, perzisztens adatstruktúrák.
+
+20. Scala
+    - Miért nehéz: Komplex hibrid nyelv, amely a legmélyebb objektumorientációt
+      vegyíti a haladó funkcionális programozással. Rendkívül bonyolult típusrendszer,
+      implicit konverziók, magas absztrakció.
+
+--------------------------------------------------------------------------------
+IV. TIER: A LEGMAGASABB NEHÉZSÉGŰ / ALACSONY SZINTŰ RENDSZERNYELVEK
+--------------------------------------------------------------------------------
+21. C
+    - Miért nehéz: Manuális memóriakezelés (malloc / free), közvetlen mutatók
+      (pointers) és mutatóaritmetika. Nincs memóriabiztonság: puffer-túlcsordulás,
+      dangling pointer és nem definiált viselkedés (Undefined Behavior) leselkedik.
+
+22. Zig
+    - Miért nehéz: Alacsony szintű rendszernyelv kézi memóriafoglalókkal (allocators),
+      nincs szemétgyűjtő, nincs rejtett vezérlés. A fordítási idejű metaprogramozás
+      (comptime) mesteri szintű ismeretet kíván.
+
+23. C++
+    - Miért nehéz: A világ egyik legösszetettebb programozási nyelve. Hatalmas
+      szabványkönyvtár, sablon metaprogramozás, többszörös öröklődés, move szemantika,
+      RAII, manuális memóriakezelés és évtizedes örökölt kompatibilitási rétegek.
+
+24. Rust
+    - Miért nehéz: A kölcsönzés-ellenőrző (borrow checker), a tulajdonlási modell
+      (ownership), az élettartamok (lifetimes) és a szigorú típusrendszer miatt
+      a kezdők gyakran "harcolnak a fordítóval". Bár garantálja a memóriabiztonságot,
+      nagyon meredek a tanulási görbéje.
+
+25. Haskell
+    - Miért a legnehezebb: Tiszta funkcionális nyelv alapértelmezett lusta kiértékeléssel
+      (lazy evaluation). Magas szintű matematikai és kategóriaelméleti absztrakciókat
+      használ (monádok, funktorok, applicative-ok). Teljesen más gondolkodásmódot
+      igényel, mint az iparban megszokott imperatív és OOP nyelvek.
+================================================================================
