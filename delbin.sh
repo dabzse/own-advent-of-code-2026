@@ -58,4 +58,7 @@ rm -rf rust/target 2>/dev/null || true
 # 14. Haskell (bináris, .o és .hi fájlok)
 rm -f haskell/blackjack haskell/blackjack-gui haskell/*.o haskell/*.hi 2>/dev/null || true
 
+# 15. Általános biztonsági takarítás (ha bárhol keletkezett .class, .o, .hi, .jar, .ppu)
+find . -maxdepth 3 -type f \( -name "*.class" -o -name "*.hi" -o -name "*.ppu" \) -delete 2>/dev/null || true
+
 echo -e "\033[1;32m[delbin.sh]\033[0m A tisztítás sikeresen befejeződött! Minden bináris és build fájl eltávolítva."
